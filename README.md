@@ -44,15 +44,21 @@ vertex-govsec/
 │   └── vertex_govsec_mcp.py       # Servidor FastMCP (stdio)
 ├── .gitignore
 └── README.md
-Instalación y Arranque Rápido
+
+
+# Instalación y Arranque Rápido
+
 1. Preparar entorno Python e ingestar CISA KEV
+
 PowerShell
 python -m venv .env
 .\.env\Scripts\Activate.ps1
 pip install duckdb requests fastmcp fastapi uvicorn httpx pydantic
 
 # Descargar catálogo oficial CISA KEV y construir bóveda DuckDB
+
 python .\scripts\build_govsec_dataset.py
+
 2. Cargar el modelo local en LM Studio
 Descarga vertex-govsec-2b (Q4_K_M GGUF) desde Hugging Face: Denisijcu/vertex-govsec-2b-gguf.
 
@@ -61,6 +67,7 @@ Cárgalo en LM Studio y levanta el servidor local en http://127.0.0.1:1234.
 Verifica que MODEL_ID en api/main.py coincida con el identificador cargado en LM Studio.
 
 3. Levantar Backend y Consola SOC
+
 PowerShell
 # Terminal 1 — Backend FastAPI
 .\.env\Scripts\Activate.ps1
