@@ -1,6 +1,3 @@
-### 2. README del Proyecto para GitHub (`E:\vertex-govsec\README.md`)
-
-```markdown
 # Vertex-GovSec
 
 Plataforma local de **inteligencia de amenazas (CTI)**, auditoría de stack y **triage SOC 100% offline**, desarrollada por **Vertex Coders LLC**.
